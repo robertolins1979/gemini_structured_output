@@ -1,0 +1,15 @@
+# Venv
+.venv/
+
+# Environment variables (credentials)
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# UV lock and setup files
+.python-version
+.uv/
